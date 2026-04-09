@@ -1,0 +1,120 @@
+[
+  {
+    "id": "local-1",
+    "name": "Remera Essential Algodón",
+    "description": "Remera de algodón 100% peinado, corte recto, talle amplio. Perfecta para el día a día.",
+    "price": 9500,
+    "comparePrice": 40000,
+    "images": ["https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&auto=format&fit=crop"],
+    "provider": "local",
+    "stock": 15,
+    "category": "Remeras",
+    "tags": ["remera", "basica", "algodon", "unisex"]
+  },
+  {
+    "id": "local-2",
+    "name": "Remera Oversize Graphic",
+    "description": "Remera oversize con estampado gráfico minimalista. Algodón 280g.",
+    "price": 11500,
+    "comparePrice": 16000,
+    "images": ["https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?w=800&auto=format&fit=crop"],
+    "provider": "local",
+    "stock": 10,
+    "category": "Remeras",
+    "tags": ["remera", "oversize", "grafica"]
+  },
+  {
+    "id": "local-3",
+    "name": "Jean Slim Fit Negro",
+    "description": "Jean elastizado corte slim, tiro medio. Lavado oscuro premium.",
+    "price": 22000,
+    "images": ["https://images.unsplash.com/photo-1542272604-787c3835535d?w=800&auto=format&fit=crop"],
+    "provider": "local",
+    "stock": 8,
+    "category": "Pantalones",
+    "tags": ["jean", "slim", "negro"]
+  },
+  {
+    "id": "local-4",
+    "name": "Jogger Cargo Beige",
+    "description": "Pantalón jogger cargo con bolsillos laterales. Tela ripstop liviana.",
+    "price": 18500,
+    "comparePrice": 24000,
+    "images": ["https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=800&auto=format&fit=crop"],
+    "provider": "local",
+    "stock": 12,
+    "category": "Pantalones",
+    "tags": ["jogger", "cargo", "beige"]
+  },
+  {
+    "id": "local-5",
+    "name": "Zapatillas Running Lite",
+    "description": "Zapatillas livianas para running y uso diario. Suela EVA amortiguada.",
+    "price": 55000,
+    "comparePrice": 72000,
+    "images": ["https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&auto=format&fit=crop"],
+    "provider": "local",
+    "stock": 7,
+    "category": "Calzado",
+    "tags": ["zapatillas", "running", "deporte"]
+  },
+  {
+    "id": "local-6",
+    "name": "Bucket Hat Canvas",
+    "description": "Sombrero tipo bucket en canvas 100% algodón. Tiro medio, ala corta.",
+    "price": 6800,
+    "images": ["https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=800&auto=format&fit=crop"],
+    "provider": "local",
+    "stock": 20,
+    "category": "Accesorios",
+    "tags": ["sombrero", "bucket", "canvas", "verano"]
+  },
+  {
+    "id": "dropar-7",
+    "name": "Mochila Urbana 25L",
+    "description": "Mochila resistente al agua con compartimento acolchado para laptop 15\".",
+    "price": 28000,
+    "comparePrice": 35000,
+    "images": ["https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&auto=format&fit=crop"],
+    "provider": "dropar",
+    "stock": 20,
+    "category": "Accesorios",
+    "tags": ["mochila", "urbana", "laptop", "impermeable"]
+  },
+  {
+    "id": "dropar-8",
+    "name": "Auriculares Bluetooth TWS",
+    "description": "Auriculares inalámbricos con cancelación activa de ruido. Batería 30h.",
+    "price": 45000,
+    "comparePrice": 60000,
+    "images": ["https://images.unsplash.com/photo-1572536147248-ac59a8abfa4b?w=800&auto=format&fit=crop"],
+    "provider": "dropar",
+    "stock": 5,
+    "category": "Electrónica",
+    "tags": ["auriculares", "bluetooth", "anc"]
+  },
+  {
+    "id": "dropar-9",
+    "name": "Smartwatch Fitness Pro",
+    "description": "Reloj inteligente con monitor cardíaco, GPS y 7 días de batería.",
+    "price": 89000,
+    "comparePrice": 110000,
+    "images": ["https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=800&auto=format&fit=crop"],
+    "provider": "dropar",
+    "stock": 12,
+    "category": "Electrónica",
+    "tags": ["smartwatch", "fitness", "gps"]
+  },
+  {
+    "id": "emidica-10",
+    "name": "Suplemento Proteína Whey 1kg",
+    "description": "Proteína whey concentrada con 24g de proteína por porción. Sabor chocolate.",
+    "price": 35000,
+    "comparePrice": 42000,
+    "images": ["https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=800&auto=format&fit=crop"],
+    "provider": "emidica",
+    "stock": 30,
+    "category": "Suplementos",
+    "tags": ["proteina", "whey", "chocolate", "gym"]
+  }
+]
